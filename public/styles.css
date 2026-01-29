@@ -1,0 +1,118 @@
+/**
+ * útfæra
+ *
+ * @format
+ */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: system-ui, Arial, Helvetica, sans-serif;
+	line-height: 1.5;
+}
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 1rem;
+}
+
+.site-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0.5rem 0;
+}
+
+.brand {
+	text-decoration: none;
+	font-weight: 800;
+	color: inherit;
+}
+
+.site-footer {
+	margin-top: 2rem;
+	padding-top: 1rem;
+	border-top: 1px solid #eee;
+	color: #555;
+}
+
+.category-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 0.5rem;
+	padding-left: 1rem;
+}
+
+.back {
+	display: inline-block;
+	margin-bottom: 0.75rem;
+	text-decoration: none;
+}
+
+.category-header {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.score {
+	margin: 0;
+	padding: 0.5rem 0.5rem;
+	border: 1px solid #ddd;
+	border-radius: 0.5rem;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 1rem;
+	margin-top: 1rem;
+}
+
+.card {
+	border: 1px solid #ddd;
+	border-radius: 0.75rem;
+	padding: 1rem;
+	background: #fff;
+}
+
+.question {
+	margin: 0 0 0.5rem;
+	font-size: 1rem;
+}
+
+details summary {
+	cursor: pointer;
+}
+
+.answer {
+	margin-top: 0.5rem;
+}
+
+.actions {
+	display: flex;
+	gap: 0.5rem;
+	margin-top: 0.5rem;
+}
+
+.actions button {
+	padding: 0.5rem 0.75rem;
+	border-radius: 0.5rem;
+	border: 1px solid #ccc;
+	background: #f6f6f6;
+	cursor: pointer;
+}
+
+.actions button:hover {
+	background: #eee;
+}
+
+.status {
+	margin: 0.5rem 0 0;
+}
